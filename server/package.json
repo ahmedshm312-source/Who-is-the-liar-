@@ -1,0 +1,17 @@
+{
+  "name": "who-is-the-liar-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted WebSocket room server for مين الكذاب؟",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "8.23.4"
+  }
+}
