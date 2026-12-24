@@ -27,7 +27,7 @@ public class MainActivity extends Activity {
         web.setWebViewClient(new WebViewClient());
         web.setWebChromeClient(new WebChromeClient());
         setContentView(web);
-        if (savedInstanceState == null) web.loadUrl("https://who-is-the-liar.onrender.com")
+        if (savedInstanceState == null) web.loadUrl("https://who-is-the-liar.onrender.com");
 
         else web.restoreState(savedInstanceState);
     }
